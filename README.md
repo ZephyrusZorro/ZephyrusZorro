@@ -119,7 +119,7 @@ The hardest bug in inventory software isn't adding numbers—it's dealing with p
 </details>
 
 <details>
-<summary>24 public repositories</summary>
+<summary>25 public repositories</summary>
 
 | Repository | Description | Language |
 | :--- | :--- | :--- |
@@ -141,6 +141,7 @@ The hardest bug in inventory software isn't adding numbers—it's dealing with p
 | [project-mrindustries](https://github.com/ZephyrusZorro/project-mrindustries) | Flask and OpenCV virtual try-on proof of concept built for a multi-community e-commerce internship assessment. | Python |
 | [relaydesk](https://github.com/ZephyrusZorro/relaydesk) | Voice-enabled IT support ops workbench in n8n with multi-agent Ollama LLMs, durable SQLite worker, and cached hybrid RAG. | JavaScript |
 | [shelfday](https://github.com/ZephyrusZorro/shelfday) | Daily kitchen stock and prep workbench with FEFO batch expiry allocation, atomic shortage rollback, and retry-safe writes. | TypeScript |
+| [take-two](https://github.com/ZephyrusZorro/take-two) | A conversational image and video workspace built with the fal Agent SDK. Refine a specific take and compare revisions. | TypeScript |
 | [tark-ai](https://github.com/ZephyrusZorro/tark-ai) | Local-first Python AST code auditor, Halstead complexity analyzer, timed test runner, and Socratic practice studio. | Python |
 | [traceguard](https://github.com/ZephyrusZorro/traceguard) | Causal multi-agent failure attribution (C3-Attributor), CaMeL-inspired prompt-injection firewall, and OTel counterfactual replay. | Python |
 | [vaani-clinical](https://github.com/ZephyrusZorro/vaani-clinical) | Educational clinical intake simulation synthesizing structured SOAP notes and HL7 FHIR R4 bundles. | Python |
