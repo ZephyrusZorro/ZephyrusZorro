@@ -119,11 +119,12 @@ The hardest bug in inventory software isn't adding numbers—it's dealing with p
 </details>
 
 <details>
-<summary>25 public repositories</summary>
+<summary>26 public repositories</summary>
 
 | Repository | Description | Language |
 | :--- | :--- | :--- |
 | [aegiscore](https://github.com/ZephyrusZorro/aegiscore) | AegisCore v2.0 — Institutional Real-Time Payment Fraud, Personalized PageRank Graph AML, Online L2-SGD ML &amp; Risk Decisioning Engine | TypeScript |
+| [afterglow-studio](https://github.com/ZephyrusZorro/afterglow-studio) | An interactive single release with an original procedural soundtrack, waveform player and a browser-based editor that exports standalone release pages. | JavaScript |
 | [ai-traffic-signal-optimization](https://github.com/ZephyrusZorro/ai-traffic-signal-optimization) | Real-time OpenCV traffic signal optimizer with adaptive MOG2 queue-density timing and emergency vehicle preemption. | Python |
 | [case-vault](https://github.com/ZephyrusZorro/case-vault) | Case document management with encrypted evidence storage, role-based access controls, version history, and tamper-evident audit logs. | Python |
 | [cryptoz](https://github.com/ZephyrusZorro/cryptoz) | Crypto market research, chart studies, market breadth, and paper trading workstation with live Vercel demo. | JavaScript |
