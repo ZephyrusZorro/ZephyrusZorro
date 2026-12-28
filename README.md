@@ -119,7 +119,7 @@ The hardest bug in inventory software isn't adding numbers—it's dealing with p
 </details>
 
 <details>
-<summary>26 public repositories</summary>
+<summary>28 public repositories</summary>
 
 | Repository | Description | Language |
 | :--- | :--- | :--- |
@@ -137,6 +137,8 @@ The hardest bug in inventory software isn't adding numbers—it's dealing with p
 | [nephroguard](https://github.com/ZephyrusZorro/nephroguard) | Zero-dependency local renal review and clinical I-PASS handoff training workspace with FHIR R4 export and SQLite. | Python |
 | [offcut-atlas](https://github.com/ZephyrusZorro/offcut-atlas) | Material planning workbench for framing studios with verified cut lists, traceable offcuts, and two-order lookahead. | Python |
 | [Omnimate-Shots](https://github.com/ZephyrusZorro/Omnimate-Shots) | TypeScript API for screenshot ingestion, JSON metadata indexing, and filtered HTTP search. | TypeScript |
+| [omnimate_sweep](https://github.com/ZephyrusZorro/omnimate_sweep) | &quot;A specialized application that scans photos and extracts data&quot; | JavaScript |
+| [omnimateScanbox](https://github.com/ZephyrusZorro/omnimateScanbox) | Empty placeholder for a paper-to-PDF workflow. | - |
 | [parallax](https://github.com/ZephyrusZorro/parallax) | PARALLAX v2.0 — Neuro-symbolic multimodal causal digital twin &amp; counterfactual resilience engine. | Python |
 | [project](https://github.com/ZephyrusZorro/project) | Archive of my early HTML/CSS/JS portfolio — current 3D studio &amp; engineering portfolio is live at zephyruszoro09.vercel.app. | HTML |
 | [project-mrindustries](https://github.com/ZephyrusZorro/project-mrindustries) | Flask and OpenCV virtual try-on proof of concept built for a multi-community e-commerce internship assessment. | Python |
