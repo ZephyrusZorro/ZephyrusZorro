@@ -9,6 +9,15 @@ on:
   workflow_dispatch: {}
   push:
     branches: [main]
+    paths-ignore:
+      - generate.py
+      - profile.json
+      - .github/workflows/refresh-profile.yml
+
+# Both publishing workflows write to the profile branch.
+concurrency:
+  group: profile-refresh
+  cancel-in-progress: false
 
 permissions:
   contents: write
@@ -19,6 +28,8 @@ jobs:
     steps:
       - name: Checkout repository
         uses: actions/checkout@v4
+        with:
+          ref: ${{ github.ref_name }}
 
       - name: Set up Python
         uses: actions/setup-python@v5
